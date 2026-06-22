@@ -1,0 +1,14 @@
+{
+  "name": "saga-vacation-booking-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Node.js simulation of Saga Pattern for a vacation booking platform.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/demo.js"
+  }
+}
